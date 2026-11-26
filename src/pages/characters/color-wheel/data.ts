@@ -57,8 +57,9 @@ export type ColorWheelEntry = {
   isAchromatic: boolean;
 };
 
-// 奏調はクロマ上は無彩色判定になるが、指名で色相環側に置きたいとの要望があったための例外
-const FORCE_CHROMATIC_IDS = ["kanade-shirabe"];
+// 奏調・式護曲満はクロマ上は無彩色判定になるが、指名で色相環側に置きたいとの要望があったための例外
+// (式護曲満 #839E96 は色相約162°の青緑付近に配置される)
+const FORCE_CHROMATIC_IDS = ["kanade-shirabe", "shikimori-kanemitsu"];
 
 const entries: ColorWheelEntry[] = Object.entries(characterDetails)
   // "original"キーを持つファイル(派生キャラクター)は一覧系ページと同様に対象外
