@@ -16,6 +16,8 @@ const SPRITE_ASPECT_RATIO = 2400 / 4000;
 const MIN_SPACING_MARGIN = 24;
 // 画面下にはみ出す量(スプライトの高さに対する割合)
 const BOTTOM_OFFSET_RATIO = 0.44;
+// TOPに立たせるのは基本立ち絵(〜_sprite_0.png)のみ
+const BASE_SPRITE_SUFFIX = "_0.png";
 
 const shuffle = <Item,>(items: Item[]): Item[] => {
   const result = [...items];
@@ -76,8 +78,15 @@ export const StationSprites: React.FC<StationSpritesProps> = ({
   const sprites = useMemo(() => {
     if (gapCenters.length === 0) return [];
 
-    const candidates = Object.entries(characterDetails).filter(
-      ([, character]) => !character.original && character.sprites.length > 0
+    // 基本立ち絵(ファイル名が _0.png)を持つキャラだけを候補にする
+    const candidates = Object.entries(characterDetails).flatMap(
+      ([fileId, character]) => {
+        if (character.original) return [];
+        const baseSprite = character.sprites.find((sprite) =>
+          sprite.spriteUrl.endsWith(BASE_SPRITE_SUFFIX)
+        );
+        return baseSprite ? [{ fileId, baseSprite }] : [];
+      }
     );
     const desiredCount = Math.min(
       candidates.length,
@@ -92,9 +101,9 @@ export const StationSprites: React.FC<StationSpritesProps> = ({
 
     return shuffle(candidates)
       .slice(0, centers.length)
-      .map(([fileId, character], index) => ({
+      .map(({ fileId, baseSprite }, index) => ({
         fileId,
-        src: getImageUrl(character.sprites[0], "sprite"),
+        src: getImageUrl(baseSprite, "sprite"),
         left: centers[index] - spriteWidth / 2,
       }));
   }, [gapCenters, spriteWidth]);

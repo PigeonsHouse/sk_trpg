@@ -229,6 +229,10 @@
     ]
   },
   {
+    "title": "禍者",
+    "characters": []
+  },
+  {
     "title": "静なるテロリスタ",
     "characters": [
       {
@@ -338,7 +342,7 @@
       {
         "id": "shikimori-kanemitsu",
         "name": "式護 曲満",
-        "iconUrl": "/images/ShikimoriKanemitsu/icon/ShikimoriKanemitsu_icon_0.png",
+        "iconUrl": "/images/ShikimoriKanemitsu/icon/ShikimoriKanemitsu_icon_1.png",
         "color": "#839E96"
       }
     ]

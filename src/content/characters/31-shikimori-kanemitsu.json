@@ -21,16 +21,16 @@
   },
   "sprites": [
     {
-      "iconUrl": "/images/ShikimoriKanemitsu/icon/ShikimoriKanemitsu_icon_0.png",
-      "spriteUrl": "/images/ShikimoriKanemitsu/sprite/ShikimoriKanemitsu_sprite_0.png"
-    },
-    {
       "iconUrl": "/images/ShikimoriKanemitsu/icon/ShikimoriKanemitsu_icon_1.png",
       "spriteUrl": "/images/ShikimoriKanemitsu/sprite/ShikimoriKanemitsu_sprite_1.png"
     },
     {
       "iconUrl": "/images/ShikimoriKanemitsu/icon/ShikimoriKanemitsu_icon_2.png",
       "spriteUrl": "/images/ShikimoriKanemitsu/sprite/ShikimoriKanemitsu_sprite_2.png"
+    },
+    {
+      "iconUrl": "/images/ShikimoriKanemitsu/icon/ShikimoriKanemitsu_icon_3.png",
+      "spriteUrl": "/images/ShikimoriKanemitsu/sprite/ShikimoriKanemitsu_sprite_3.png"
     }
   ],
   "status": {
@@ -67,7 +67,7 @@
     {
       "title": "イザナミの棺",
       "comment": "なァに、俺達ァ共犯者だよ。罪も折半ってワケだ。ちゃーんと半分はオタクが持てよ？",
-      "iconUrl": "/images/ShikimoriKanemitsu/icon/ShikimoriKanemitsu_icon_0.png",
+      "iconUrl": "/images/ShikimoriKanemitsu/icon/ShikimoriKanemitsu_icon_1.png",
       "companions": [
         {
           "name": "温羅 嶽丸",
@@ -81,7 +81,7 @@
     {
       "title": "OOしないと出られない部屋",
       "comment": "ハーン、俺ちゃん疲れてるのかねぇ...温ちゃん、今日もう帰らね？",
-      "iconUrl": "/images/ShikimoriKanemitsu/icon/ShikimoriKanemitsu_icon_0.png",
+      "iconUrl": "/images/ShikimoriKanemitsu/icon/ShikimoriKanemitsu_icon_1.png",
       "companions": [
         {
           "name": "温羅 嶽丸",
@@ -95,7 +95,7 @@
     {
       "title": "阿吽の呼吸検定",
       "comment": "まったく、ひでぇ目に遭ったぜ！もうオタクの好奇心には従いませんからね～！？",
-      "iconUrl": "/images/ShikimoriKanemitsu/icon/ShikimoriKanemitsu_icon_0.png",
+      "iconUrl": "/images/ShikimoriKanemitsu/icon/ShikimoriKanemitsu_icon_1.png",
       "companions": [
         {
           "name": "温羅 嶽丸",
@@ -109,7 +109,7 @@
     {
       "title": "メサヰアコンプレクス",
       "comment": "たァく...一人で勝手に抱え込むなし？一緒飯食いに行くぐらいはするっての。",
-      "iconUrl": "/images/ShikimoriKanemitsu/icon/ShikimoriKanemitsu_icon_0.png",
+      "iconUrl": "/images/ShikimoriKanemitsu/icon/ShikimoriKanemitsu_icon_1.png",
       "companions": [
         {
           "name": "温羅 嶽丸",
@@ -123,19 +123,19 @@
   ],
   "qaList": [
     {
-      "iconUrl": "/images/ShikimoriKanemitsu/icon/ShikimoriKanemitsu_icon_0.png",
+      "iconUrl": "/images/ShikimoriKanemitsu/icon/ShikimoriKanemitsu_icon_1.png",
       "answer": "俺ちゃんのような高潔な人間は～...優雅に目覚めてコーヒーなんぞ嗜みながら読書...いや、ちょっとばかし散歩してフラァ～っと美術館に立ち寄る、の方が文化人っぽくて良いかァ？\n※正解はパチンコ、時々キャバクラ。"
     },
     {
-      "iconUrl": "/images/ShikimoriKanemitsu/icon/ShikimoriKanemitsu_icon_0.png",
+      "iconUrl": "/images/ShikimoriKanemitsu/icon/ShikimoriKanemitsu_icon_1.png",
       "answer": "そりゃぁレディを待たせるわけにはいきませんので、早くいくに決まってるじゃないですか～！\n※女性相手以外は時間ぴったりに来がち。"
     },
     {
-      "iconUrl": "/images/ShikimoriKanemitsu/icon/ShikimoriKanemitsu_icon_0.png",
+      "iconUrl": "/images/ShikimoriKanemitsu/icon/ShikimoriKanemitsu_icon_1.png",
       "answer": "う～ん、世界平和？\nありきたりに聞こえるカモだけどさァ、俺ちゃんの仕事がなくなってくれる世界になって欲しいモンよねェ～。早く帰らせてくれよォ～！"
     },
     {
-      "iconUrl": "/images/ShikimoriKanemitsu/icon/ShikimoriKanemitsu_icon_0.png",
+      "iconUrl": "/images/ShikimoriKanemitsu/icon/ShikimoriKanemitsu_icon_1.png",
       "answer": "ハァン、なんも思いつかね～なァ。仕事なくなったらいよいよ暇だろうし、交通整備でもやっとこうか？...いや、死ぬ間際に交通整備は流石にヤかも！"
     }
   ],
