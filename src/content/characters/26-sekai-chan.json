@@ -1,0 +1,131 @@
+{
+  "shortId": "SKI",
+  "name": "せかいちゃん",
+  "enName": "SEKAI CHAN",
+  "thumbnailUrl": "/images/SekaiChan/SekaiChan_ad.png",
+  "colorPalette": [
+    "#cedddf",
+    "#D5F6CC",
+    "#F5F69E"
+  ],
+  "backgroundUrl": "/images/bg/SekaiChan_bg.jpg",
+  "profile": {
+    "description": "「はじめまして！ぼくはせかいちゃん！この世界のことなーんでもしってるから、せかいちゃん！\n　わかんないことあったら、どどーんと任せておいて！\n　…なんてね。誰もいないっていうのにね。」\n\n名前は勝手に自分でそう呼んでいるだけ。\n理由は、「名前ってのがあった方がなんか素敵」だから。\n本当の名前があったのかさえもわからない。",
+    "age": "???",
+    "gender": "女性",
+    "height": "158cm",
+    "weight": "43kg",
+    "job": "放浪者",
+    "birthday": "???",
+    "from": "???"
+  },
+  "sprites": [
+    {
+      "spriteUrl": "/images/SekaiChan/sprite/SekaiChan_sprite_1.png",
+      "iconUrl": "/images/SekaiChan/icon/SekaiChan_icon_1.png"
+    },
+    {
+      "spriteUrl": "/images/SekaiChan/sprite/SekaiChan_sprite_2.png",
+      "iconUrl": "/images/SekaiChan/icon/SekaiChan_icon_2.png"
+    }
+  ],
+  "status": {
+    "type": "CoC6版",
+    "str": 13,
+    "con": 16,
+    "pow": 8,
+    "dex": 10,
+    "app": 18,
+    "siz": 10,
+    "int": 8,
+    "edu": 13,
+    "san": 40,
+    "hp": 13,
+    "mp": 8,
+    "luck": 40,
+    "idea": 40,
+    "knowledge": 65
+  },
+  "skills": {
+    "回避": 67,
+    "隠れる": 70,
+    "聞き耳": 65,
+    "目星": 50,
+    "製作(石のオブジェ)": 80,
+    "ナビゲート": 50,
+    "物理学": 71
+  },
+  "histories": [
+    {
+      "title": "Good morning ALL",
+      "comment": "ひっせい、みてみて！きれいな石をみつけたの！\nしょうがないな～、これひっせいにあげるよ！",
+      "iconUrl": "/images/SekaiChan/icon/SekaiChan_icon_1.png",
+      "companions": [
+        {
+          "name": "芥川 畢生",
+          "enName": "AKUTAGAWA HISSEI",
+          "color": "#211816",
+          "iconUrl": "/images/SekaiChan/companions/Hissei.png",
+          "nickName": "ひっせい"
+        }]
+    },
+    {
+      "title": "クレイジーラフティーショー！",
+      "comment": "いえ～い！観客のみんな～！みてる～？\nあれ？いない？おっかしいなぁ...こんなにぼくがかわいいのに...",
+      "iconUrl": "/images/SekaiChan/icon/SekaiChan_icon_1.png",
+      "companions": []
+    },
+    {
+      "title": "たたら",
+      "comment": "わあ！お着物、どこかで汚しちゃったみたい...。\nひっせい、ごめんなさい...洗って...？",
+      "iconUrl": "/images/SekaiChan/icon/SekaiChan_icon_2.png",
+      "companions": [
+        {
+          "name": "芥川 畢生",
+          "enName": "AKUTAGAWA HISSEI",
+          "color": "#211816",
+          "iconUrl": "/images/SekaiChan/companions/Hissei.png",
+          "nickName": "ひっせい"
+        }]
+    },
+    {
+      "title": "絶体絶命 DEATH忍THEギョージャ",
+      "comment": "ぎょーざ、おいしかった～！まんぷくまんぷく～\nあ、月見バーガーも食べたいな～。ひっせい、はやくいこう～！",
+      "iconUrl": "/images/SekaiChan/icon/SekaiChan_icon_2.png",
+      "companions": [
+        {
+          "name": "芥川 畢生",
+          "enName": "AKUTAGAWA HISSEI",
+          "color": "#211816",
+          "iconUrl": "/images/SekaiChan/companions/Hissei.png",
+          "nickName": "ひっせい"
+        }]
+    }
+  ],
+  "qaList": [
+    {
+      "answer": "おやすみの日ってこと？う～ん、毎日おやすみだしなぁ～...\n毎日やってることなら、おさんぽ！おんなじ場所でも、来る時期によってお宝があったりするから、欠かせないんだぁ～！",
+      "iconUrl": "/images/SekaiChan/icon/SekaiChan_icon_1.png"
+    },
+    {
+      "answer": "まちあわせ？呼ばれればどこでも行くよ～\n（終末世界に待ち合わせという概念はないが、強いて言うならマイペースなため遅れがちだろう。）",
+      "iconUrl": "/images/SekaiChan/icon/SekaiChan_icon_1.png"
+    },
+    {
+      "answer": "毎日おもしろいことが起きてほしい！おんなじ景色ばっかりじゃつまんないよ～！\nあと変な石がほしいかな～。積むときに「変化」がほしいよね～！\nあとね～...（その後、際限なく要望が出てくる）",
+      "iconUrl": "/images/SekaiChan/icon/SekaiChan_icon_1.png"
+    },
+    {
+      "answer": "え！困る！遊べなくなっちゃうから！\nだから...ぼくが滅亡を止めます！どっか～んと、いっぱつ！",
+      "iconUrl": "/images/SekaiChan/icon/SekaiChan_icon_1.png"
+    }
+  ],
+  "comment": "せかいちゃん～！\nAPP18と聞き、納得感のある子を産もうという強い心意気で生み落としました。\nあとHO情報から技能は何が必要か全く浮かばず、石を積むことにやたら長けている子になってしまった。\n\nだが、そういうシナリオ開始前の思案全部ぶっ飛ばして全力で面白かった～！感情豊かで、ひたすらに愉快な子でした。ちいさきいのち、ってかんじ。かわいいね。\n相方とのデコボコ感があまりに愛おしかったなあ。ひたすらにおまぬけだった。ちょくちょくギャグになっていた、愉快！\nキャラクターだけじゃなく、KP・PLみんなで笑ってた印象。温かい卓だった～！卓全体の雰囲気含め、大好きな子達です。",
+  "artGallery": [
+    "/images/SekaiChan/picture/picture_1.png",
+    "/images/SekaiChan/picture/picture_2.png",
+    "/images/SekaiChan/picture/picture_3.png",
+    "/images/SekaiChan/picture/picture_4.png",
+    "/images/SekaiChan/picture/picture_5.png"
+  ]
+}

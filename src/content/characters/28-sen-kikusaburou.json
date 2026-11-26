@@ -1,0 +1,100 @@
+{
+  "shortId": "KKS",
+  "name": "千 菊三郎",
+  "enName": "SEN KIKUSABUROU",
+  "thumbnailUrl": "/images/SenKikusaburou/SenKikusaburou_ad.png",
+  "colorPalette": [
+    "#A21211",
+    "#507874",
+    "#FFE208"
+  ],
+  "backgroundUrl": "/images/bg/SenKikusaburou_bg.jpg",
+  "profile": {
+    "description": "良家に生まれ育った穏やかな青年。事実よりも人の感情を重んじる。\n好きなことを好きなだけさせてもらえる環境で育った自由人。読書好きが高じて小説家になった。\n大学の友人に触発されてオカルトにのめり込み、ネタ探しを兼ねて心霊スポットへ足を運ぶこともしばしば。\n習い事の中で気に入った剣道は、今でも近所の道場に通って続けている。\n普段は落ち着いた話しぶりだが、好きなことの話になると途端に饒舌になる。\n\n兄の名前は桜太郎。次男なのに「三郎」なのは、響きがいいから。",
+    "age": 23,
+    "gender": "男性",
+    "height": "173cm",
+    "weight": "59kg",
+    "job": "作家",
+    "birthday": "9月9日",
+    "from": "東京都"
+  },
+  "sprites": [
+    {
+      "iconUrl": "/images/SenKikusaburou/icon/SenKikusaburou_icon_0.png",
+      "spriteUrl": "/images/SenKikusaburou/sprite/SenKikusaburou_sprite_0.png"
+    }
+  ],
+  "status": {
+    "type": "CoC7版",
+    "str": 45,
+    "con": 50,
+    "pow": 45,
+    "dex": 50,
+    "app": 75,
+    "siz": 55,
+    "int": 80,
+    "edu": 65,
+    "hp": 10,
+    "mp": 9,
+    "san": 45,
+    "idea": 80,
+    "luck": 40,
+    "knowledge": 65
+  },
+  "skills": {
+    "近接戦闘(刀剣)": 80,
+    "図書館": 80,
+    "目星": 80,
+    "信用": 55,
+    "説得": 70,
+    "母国語": 85,
+    "オカルト": 85,
+    "心理学": 40
+  },
+  "histories": [
+    {
+      "title": "ガシャン！",
+      "comment": "いやはや、まさに現実は小説より奇なり、だね。こうであってくれないと、張り合いがないからね！",
+      "iconUrl": "/images/SenKikusaburou/icon/SenKikusaburou_icon_0.png",
+      "companions": [
+        {
+          "name": "粕井 颯真",
+          "enName": "KASUI SOUMA",
+          "color": "#E58C22",
+          "iconUrl": "/images/SenKikusaburou/companions/kasui_icon.png",
+          "nickName": "粕井さん"
+        },
+        {
+          "name": "新島 梟",
+          "enName": "NIIJIMA FUKUROU",
+          "color": "#99784B",
+          "iconUrl": "/images/common/companions_NoImage.png",
+          "nickName": "新島さん"
+        }
+      ]
+    }
+  ],
+  "qaList": [
+    {
+      "iconUrl": "/images/SenKikusaburou/icon/SenKikusaburou_icon_0.png",
+      "answer": "本の海に潜っているか、道場で竹刀を振っているか、心霊スポットを巡っているか。だいたいそのどれかだね！\nこの前も「出る」と噂のトンネルに行ってきたんだ。結局何も出なかったけれど、帰り道の月がやけに赤くてね。あれは良い一行になったよ。いやあ、収穫収穫！"
+    },
+    {
+      "iconUrl": "/images/SenKikusaburou/icon/SenKikusaburou_icon_0.png",
+      "answer": "早めに行く方だね。待ち時間というのは、物語でいう序章みたいなものだろう？\n行き交う人を眺めて「あの人はこれから誰に会うのだろう」なんて筋書きを考えていると、あっという間に時間が過ぎてしまうんだ。気づいたら相手に肩を叩かれている、なんてこともしょっちゅうさ。"
+    },
+    {
+      "iconUrl": "/images/SenKikusaburou/icon/SenKikusaburou_icon_0.png",
+      "answer": "願い事かあ！そうだね、この世とあの世の境目に、一晩だけ茶室を開いてみたいね。\n向こう側のお客人が何を想って、どうしてこちらに留まり続けるのか。膝を突き合わせてゆっくり聞いてみたいんだ。\nどんな本にも書かれていない話が聞けるに違いないだろう？想像するだけで筆が走りそうだ！"
+    },
+    {
+      "iconUrl": "/images/SenKikusaburou/icon/SenKikusaburou_icon_0.png",
+      "answer": "地球最後の日だって？それは大変だ、急いで書き留めなくては！\n人々がどんな顔で空を見上げて、どんな言葉を交わすのか。こんな取材の機会、二度とないだろう？\n読む人がいなくなる？構わないさ。宇宙のどこかの誰かが拾ってくれるかもしれないじゃないか！"
+    }
+  ],
+  "comment": "この子はキャラシ・立ち絵・プレイをそれぞれ交換してやる催しで産まれた子です。なので、立ち絵も設定も鈴木乖離産では、ない...！\n人に描いてもらうので、好きな男の要素オーダーしました。華奢で中性的な男！うれしい！\n\n正直設定もオモロだったので、もっと作家先生っぽいことを鈴木乖離が言えたらよかったなあという反省は、ある。一方、ややネジ外れていそうなかんじなので、多少快闊でトンチキな感じにしてもハマってくれたのはうれしいポイント。\n催しとして非常におもろかったな～またやりたい！",
+  "artGallery": [
+    "/images/SenKikusaburou/picture/picture_1.png"
+  ]
+}

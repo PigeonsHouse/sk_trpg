@@ -253,5 +253,106 @@
   {
     "title": "ディア/Anonymity",
     "characters": []
+  },
+  {
+    "title": "豪華客船と怪盗団",
+    "characters": [
+      {
+        "id": "sandoria-k",
+        "name": "サンドリア・K",
+        "iconUrl": "/images/SandoriaK/icon/SandoriaK_icon_1.png",
+        "color": "#32cfcf"
+      }
+    ]
+  },
+  {
+    "title": "Good morning ALL",
+    "characters": [
+      {
+        "id": "sekai-chan",
+        "name": "せかいちゃん",
+        "iconUrl": "/images/SekaiChan/icon/SekaiChan_icon_1.png",
+        "color": "#cedddf"
+      }
+    ]
+  },
+  {
+    "title": "クレイジーラフティーショー！",
+    "characters": []
+  },
+  {
+    "title": "たたら",
+    "characters": []
+  },
+  {
+    "title": "絶体絶命 DEATH忍THEギョージャ",
+    "characters": []
+  },
+  {
+    "title": "後書きに花束を",
+    "characters": [
+      {
+        "id": "souma-kuniteru",
+        "name": "爽間 国輝",
+        "iconUrl": "/images/SoumaKuniteru/icon/SoumaKuniteru_icon_1.png",
+        "color": "#E85125"
+      }
+    ]
+  },
+  {
+    "title": "ガシャン！",
+    "characters": [
+      {
+        "id": "sen-kikusaburou",
+        "name": "千 菊三郎",
+        "iconUrl": "/images/SenKikusaburou/icon/SenKikusaburou_icon_0.png",
+        "color": "#A21211"
+      }
+    ]
+  },
+  {
+    "title": "鰯と柊",
+    "characters": [
+      {
+        "id": "shigureba-karasu",
+        "name": "慈雨羽 鴉",
+        "iconUrl": "/images/ShigurebaKarasu/icon/ShigurebaKarasu_icon_1.png",
+        "color": "#0E2634"
+      }
+    ]
+  },
+  {
+    "title": "マジックブルーの境界線",
+    "characters": [
+      {
+        "id": "serifune-kokone",
+        "name": "台詞根 ここね",
+        "iconUrl": "/images/SerifuneKokone/icon/SerifuneKokone_icon_0.png",
+        "color": "#FEB43F"
+      }
+    ]
+  },
+  {
+    "title": "イザナミの棺",
+    "characters": [
+      {
+        "id": "shikimori-kanemitsu",
+        "name": "式護 曲満",
+        "iconUrl": "/images/ShikimoriKanemitsu/icon/ShikimoriKanemitsu_icon_0.png",
+        "color": "#839E96"
+      }
+    ]
+  },
+  {
+    "title": "OOしないと出られない部屋",
+    "characters": []
+  },
+  {
+    "title": "阿吽の呼吸検定",
+    "characters": []
+  },
+  {
+    "title": "メサヰアコンプレクス",
+    "characters": []
   }
 ]
