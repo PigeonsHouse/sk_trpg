@@ -1,0 +1,88 @@
+{
+  "shortId": "KON",
+  "name": "성 키오나",
+  "enName": "SEONG KIONA",
+  "thumbnailUrl": "/images/SeongKiona/SeongKiona_ad.png",
+  "colorPalette": [
+    "#FFF700",
+    "#000000",
+    "#000000"
+  ],
+  "backgroundUrl": "/images/bg/SeongKiona_bg.jpg",
+  "profile": {
+    "description": "",
+    "age": 20,
+    "gender": "女性",
+    "height": "",
+    "weight": "",
+    "job": "",
+    "birthday": "4月24日"
+  },
+  "sprites": [
+    {
+      "iconUrl": "/images/SeongKiona/icon/SeongKiona_icon_0.png",
+      "spriteUrl": "/images/SeongKiona/sprite/SeongKiona_sprite_0.png"
+    }
+  ],
+  "status": {
+    "type": "CoC6版",
+    "str": 10,
+    "con": 14,
+    "pow": 13,
+    "dex": 14,
+    "app": 16,
+    "siz": 12,
+    "int": 11,
+    "edu": 12,
+    "hp": 13,
+    "mp": 13,
+    "san": 65,
+    "idea": 55,
+    "luck": 65,
+    "knowledge": 60
+  },
+  "skills": {
+    "聞き耳": 75,
+    "図書館": 60,
+    "目星": 75,
+    "変装": 71,
+    "言いくるめ": 65,
+    "信用": 40,
+    "英語": 66,
+    "芸術(カリスマ)": 80,
+    "芸術(ボーカル)": 55,
+    "芸術(ダンス)": 55,
+    "芸術(ラップ)": 55,
+    "芸術(演技)": 55,
+    "芸術(プロデュース)": 40,
+    "心理学": 70
+  },
+  "histories": [
+    {
+      "title": "",
+      "comment": "",
+      "iconUrl": "/images/SeongKiona/icon/SeongKiona_icon_0.png",
+      "companions": []
+    }
+  ],
+  "qaList": [
+    {
+      "iconUrl": "/images/SeongKiona/icon/SeongKiona_icon_0.png",
+      "answer": ""
+    },
+    {
+      "iconUrl": "/images/SeongKiona/icon/SeongKiona_icon_0.png",
+      "answer": ""
+    },
+    {
+      "iconUrl": "/images/SeongKiona/icon/SeongKiona_icon_0.png",
+      "answer": ""
+    },
+    {
+      "iconUrl": "/images/SeongKiona/icon/SeongKiona_icon_0.png",
+      "answer": ""
+    }
+  ],
+  "comment": "",
+  "artGallery": []
+}

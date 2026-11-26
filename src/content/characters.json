@@ -226,5 +226,26 @@
     "enName": "SHIKIMORI KANEMITSU",
     "thumbnailUrl": "/images/ShikimoriKanemitsu/ShikimoriKanemitsu_ad.png",
     "color": "#839E96"
+  },
+  {
+    "id": "shunka",
+    "name": "春霞",
+    "enName": "SHUNKA",
+    "thumbnailUrl": "/images/Shunka/Shunka_ad.png",
+    "color": "#EAD8EB"
+  },
+  {
+    "id": "seong-kiona",
+    "name": "성 키오나",
+    "enName": "SEONG KIONA",
+    "thumbnailUrl": "/images/SeongKiona/SeongKiona_ad.png",
+    "color": "#FFF700"
+  },
+  {
+    "id": "sumi-kakujurou",
+    "name": "栖躬 霍十郎",
+    "enName": "SUMI KAKUJUROU",
+    "thumbnailUrl": "/images/SumiKakujurou/SumiKakujurou_ad.png",
+    "color": "#A38816"
   }
 ]

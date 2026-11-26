@@ -31,6 +31,9 @@ export const CharactersId = {
   ShigurebaKarasu: "shigureba-karasu",
   SerifuneKokone: "serifune-kokone",
   ShikimoriKanemitsu: "shikimori-kanemitsu",
+  Shunka: "shunka",
+  SeongKiona: "seong-kiona",
+  SumiKakujurou: "sumi-kakujurou",
 } as const;
 
 export type CharactersId = (typeof CharactersId)[keyof typeof CharactersId];

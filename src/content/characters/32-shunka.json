@@ -1,0 +1,70 @@
+{
+  "shortId": "SNK",
+  "name": "春霞",
+  "enName": "SHUNKA",
+  "thumbnailUrl": "/images/Shunka/Shunka_ad.png",
+  "colorPalette": [
+    "#EAD8EB",
+    "#000000",
+    "#000000"
+  ],
+  "backgroundUrl": "/images/bg/Shunka_bg.jpg",
+  "profile": {
+    "description": "",
+    "age": "???",
+    "gender": "???",
+    "height": "???",
+    "weight": "???",
+    "job": "???",
+    "birthday": "???",
+    "from": "???"
+  },
+  "sprites": [
+    {
+      "iconUrl": "/images/Shunka/icon/Shunka_icon_0.png",
+      "spriteUrl": "/images/Shunka/sprite/Shunka_sprite_0.png"
+    }
+  ],
+  "status": {
+    "type": "エモクロア",
+    "身体": 4,
+    "器用": 4,
+    "精神": 5,
+    "五感": 6,
+    "知力": 1,
+    "魅力": 4,
+    "社会": 1,
+    "運勢": 2
+  },
+  "skills": {
+    "射撃:神風": "Lv.3"
+  },
+  "histories": [
+    {
+      "title": "",
+      "comment": "",
+      "iconUrl": "/images/Shunka/icon/Shunka_icon_0.png",
+      "companions": []
+    }
+  ],
+  "qaList": [
+    {
+      "iconUrl": "/images/Shunka/icon/Shunka_icon_0.png",
+      "answer": ""
+    },
+    {
+      "iconUrl": "/images/Shunka/icon/Shunka_icon_0.png",
+      "answer": ""
+    },
+    {
+      "iconUrl": "/images/Shunka/icon/Shunka_icon_0.png",
+      "answer": ""
+    },
+    {
+      "iconUrl": "/images/Shunka/icon/Shunka_icon_0.png",
+      "answer": ""
+    }
+  ],
+  "comment": "",
+  "artGallery": []
+}

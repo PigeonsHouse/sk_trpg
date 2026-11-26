@@ -98,6 +98,13 @@
     "color": "#aaaaaa"
   },
   {
+    "id": "sumi-kakujurou",
+    "name": "栖躬 霍十郎",
+    "height": "171cm",
+    "spriteUrl": "/images/SumiKakujurou/sprite/SumiKakujurou_sprite_0.png",
+    "color": "#A38816"
+  },
+  {
     "id": "sarashina-kenji",
     "name": "更科 健治",
     "height": "172cm",
