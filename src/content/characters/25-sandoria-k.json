@@ -16,8 +16,8 @@
     "height": "157cm",
     "weight": "???",
     "job": "手品師（怪盗）",
-    "birthday": "ダミー",
-    "from": "徳島"
+    "birthday": "12月3日",
+    "from": "徳島県"
   },
   "sprites": [
     {
@@ -57,7 +57,29 @@
       "title": "豪華客船と怪盗団",
       "comment": "うっふふ、今日はご馳走ね！トクベツに、焼肉にしちゃいましょうか！",
       "iconUrl": "/images/SandoriaK/icon/SandoriaK_icon_1.png",
-      "companions": []
+      "companions": [
+        {
+          "name": "シャーロット・S",
+          "enName": "CHARLOTTE S",
+          "color": "#A92A23",
+          "iconUrl": "/images/SandoriaK/companions/Charlotte.png",
+          "nickName": "ひなたちゃん"
+        },
+        {
+          "name": "ルディス・M",
+          "enName": "RUDIS M",
+          "color": "#9BEF91",
+          "iconUrl": "/images/SandoriaK/companions/Rudis.png",
+          "nickName": "まなちゃん"
+        },
+        {
+          "name": "ポピー・T",
+          "enName": "POPPY T",
+          "color": "#A17797",
+          "iconUrl": "/images/common/companions_NoImage.png",
+          "nickName": "おばあちゃん"
+        }
+      ]
     }
   ],
   "qaList": [
@@ -78,6 +100,6 @@
       "iconUrl": "/images/SandoriaK/icon/SandoriaK_icon_1.png"
     }
   ],
-  "comment": "※耳寄り情報※胸は実はまな板。胸パットで盛っています。",
+  "comment": "なぜか家族で怪盗をやる話になったため、「あらあらうふふ」系お母さんを作りました。やはり、人類一度は懐の広い優しい笑顔の母に憧れますよね。\nキャラ設定のせいで半分ぐらいトンチキではあったが...というか前提の設定がトンチキだから、もう何でも許されるというか...ハチャメチャだったなあ。ご愉快シナリオだった、うれしい。\n\n実は大昔に動画を見たことあったものの、見事に記憶から欠落しており無事初見の反応で楽しめました。セーフ！！！",
   "artGallery": []
 }

@@ -10,7 +10,7 @@
   ],
   "backgroundUrl": "/images/bg/ShigurebaKarasu_bg.jpg",
   "profile": {
-    "description": "",
+    "description": "宗教団体「拝掌教（ハイタキョウ）」の教祖。\n物腰が柔らかく穏やかで、誰に対しても丁寧で優しい。\n仕草や声色のわずかな変化にもすぐ気づき、相手が求める言葉を自然に選ぶことができる。\n心の底から、目の前の誰かに幸せになって欲しいと願っている。\n\n一方で、人の心を読みすぎてしまうのが弱点。相手の痛みや不安を自分のことのように抱え込み、疲弊してしまう。\n人混みでは感情の欠片が一度に押し寄せてくるため、実は集会もあまり得意ではない。\nそんな時は、左耳の付け根を人差し指でなぞって心を落ち着けている。",
     "age": 27,
     "gender": "男性",
     "height": "180cm",
@@ -65,15 +65,15 @@
   "histories": [
     {
       "title": "鰯と柊",
-      "comment": "",
+      "comment": "祈。俺は、君と出会って、共に日々を重ねることができて幸せだよ。これからも、ずっと。\n俺はこの幸福を享受できた喜びがあれば、何処へだって行ける。たとえ行く末が地獄だろうとね。",
       "iconUrl": "/images/ShigurebaKarasu/icon/ShigurebaKarasu_icon_1.png",
       "companions": [
         {
-          "name": "",
-          "enName": "",
-          "color": "#000000",
+          "name": "木菟 祈",
+          "enName": "TSUKU INORI",
+          "color": "#772C4B",
           "iconUrl": "/images/ShigurebaKarasu/companions/companion_1.png",
-          "nickName": ""
+          "nickName": "祈"
         }
       ]
     }
@@ -81,22 +81,22 @@
   "qaList": [
     {
       "iconUrl": "/images/ShigurebaKarasu/icon/ShigurebaKarasu_icon_1.png",
-      "answer": ""
+      "answer": "何をするでもなく、教会内を歩き回っていることが多いですかね。\nありがたいことに、皆様にお声がけいただくことも多く...ついつい外に出たくなってしまうものです。"
     },
     {
       "iconUrl": "/images/ShigurebaKarasu/icon/ShigurebaKarasu_icon_1.png",
-      "answer": ""
+      "answer": "ありがたいことに、幹部の皆が前々から声をかけてくれるので、毎度定刻通りですね。\n早く行こうとすると、それはそれで止められてしまうので...あまり急かないようにしています。"
     },
     {
       "iconUrl": "/images/ShigurebaKarasu/icon/ShigurebaKarasu_icon_1.png",
-      "answer": ""
+      "answer": "願いはただ一つ、皆が幸せであること。\nですが...万人の幸福を願うのは、少々傲慢でしょうか。"
     },
     {
       "iconUrl": "/images/ShigurebaKarasu/icon/ShigurebaKarasu_icon_1.png",
-      "answer": ""
+      "answer": "この教会で、皆と共に終わりを迎えられたらよいですね。一人でなければ、終焉も怖くはないでしょう？"
     }
   ],
-  "comment": "両ロスしました！！！！！！！！狂う！！！！！！！！！実際狂ってる。めっちゃ狂った。",
+  "comment": "両ロスしました！！！！！！！！狂う！！！！！！！！！実際狂ってる。めっちゃ狂った。\n\n鴉はとにかく全力でメロい男にする気概で練り上げました！！！\n教祖という立場であるため、万人に平等に慈しみの念をもって接せねばと思う一方、なんだかんだ好きな人（HO信者）のことを贔屓してしまう。なんなら、教祖として崇めて、慕ってくれている状況を利用して、自分だけのものにしてしまいたい...そういう卑怯なところもある。ずるい、非常にずるい。だが、そういう弱さってうれしくないですか？\n\n卓開始の1か月以上前から念入りに相方とも関係値調整して、立ち振る舞いをイメトレし、万全の状態で臨んだら...運命ダイスでファンブルを出しました...。絶対生きて帰るって決めていたのに...。でも、物語としては綺麗だったんだよなぁ。ひたすらに悔しいが、満足もしています。",
   "artGallery": [
     "/images/ShigurebaKarasu/picture/picture_1.png",
     "/images/ShigurebaKarasu/picture/picture_2.png",

@@ -52,22 +52,22 @@
   "histories": [
     {
       "title": "マジックブルーの境界線",
-      "comment": "『ふっふっふ、我々の冒険はこれからだ！』\n...ふっふっふ、この漫画、もう少しで完成しそう。",
+      "comment": "『ふっふっふ、我々の冒険はこれからだ！』\n...えへへ、この漫画、もう少しで完成しそう。",
       "iconUrl": "/images/SerifuneKokone/icon/SerifuneKokone_icon_0.png",
       "companions": [
         {
-          "name": "",
-          "enName": "",
-          "color": "#000000",
-          "iconUrl": "/images/SerifuneKokone/companions/companion_1.png",
-          "nickName": ""
+          "name": "蝮峰 タスク",
+          "enName": "FUKUMINE TASUKU",
+          "color": "#BFFE8B",
+          "iconUrl": "/images/SerifuneKokone/companions/Tasuku.png",
+          "nickName": "タスク"
         },
         {
-          "name": "",
-          "enName": "",
-          "color": "#000000",
-          "iconUrl": "/images/SerifuneKokone/companions/companion_2.png",
-          "nickName": ""
+          "name": "戌刻 希志",
+          "enName": "KOMATOKI KISHI",
+          "color": "#8F8466",
+          "iconUrl": "/images/common/companions_NoImage.png",
+          "nickName": "シキ"
         }
       ]
     }
@@ -90,6 +90,6 @@
       "answer": "『この世界に終焉をもたらすのは我...だが、後悔はしない。これが、我の覇道なり。』\n（タブレットには不敵に笑うダークヒーロー。ここねは前髪で片目を隠すように俯いている）"
     }
   ],
-  "comment": "",
+  "comment": "ここねはとにかくアイデア勝負でした。\nデザインを考えているとき、「上目遣いになったら吹き出しに見える目、よくね？」と天啓が降ってきたのがきっかけで、漫画描きという設定が浮かんできました。あと、上目遣いにしたいので低身長。\nあとは、不思議ちゃんであって欲しかったので、台詞でしゃべるようにしたら、トンチキ野郎になったとさ...。鈴木乖離の女性PC、トンチキがちすぎないか？どうしてこうなった？",
   "artGallery": []
 }
